@@ -94,7 +94,7 @@ addEventListener('resize',fitProject);
 document.fonts.ready.then(fitProject);
 fitProject();
 // Use the public deployment URL, never a Google credential.
-const endpoint = '';
+const endpoint = 'https://script.google.com/macros/s/AKfycbx1hpAiIAN2GneY4vjs-e3w762z_2vsFenA-tDmEwyav_5geEkZ9Ow8ZT8ZViP3E-le/exec';
 const button=inquiry.querySelector('button');
 button.disabled=false;
 let attempt;
